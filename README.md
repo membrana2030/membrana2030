@@ -12,6 +12,7 @@ Backend developer (Python) and Computer Science student at Bar-Ilan University, 
 | Project | What it is |
 |---|---|
 | [mqtt-telemetry-pipeline](https://github.com/membrana2030/mqtt-telemetry-pipeline) | IoT telemetry over MQTT into partitioned PostgreSQL: at-least-once ingest with manual acks, idempotent batched writes, FastAPI API. Integration tests and a load test (~21k readings/s) in CI. |
+| [llm-story-graph](https://github.com/membrana2030/llm-story-graph) | Story → time-aware knowledge graph with Claude: structured outputs, every fact backed by a verbatim quote, entity resolution, validity intervals, offline replay and a gold-label eval in CI. Neo4j/HTML export. |
 | [tutor-platform](https://github.com/membrana2030/tutor-platform) | Multi-tenant platform for tutors and students: scheduling, homework, WebSocket chat, prepaid lessons. FastAPI, SQLAlchemy, Docker, tested in CI. |
 | [kittygram_final](https://github.com/membrana2030/kittygram_final) | Django REST + React app deployed with Docker Compose and a CI/CD pipeline (Yandex Practicum). |
 | [repet-site](https://github.com/membrana2030/repet-site) | Trilingual (RU/HE/EN, RTL) static site for my math tutoring, hosted on GitHub Pages. |
