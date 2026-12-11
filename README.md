@@ -21,4 +21,4 @@ Backend developer (Python) and Computer Science student at Bar-Ilan University, 
 
 [LinkedIn](https://www.linkedin.com/in/lev-fridman-9a61bb290/)
 
-Languages: English (fluent, my working language), Russian (native).
+Languages: English (fluent, my working language), Russian (native), Hebrew (intermediate).
